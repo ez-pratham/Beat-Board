@@ -112,6 +112,6 @@ All hardware design files are verified with KiCad 10.0 and have achieved a verif
 - **KiCad Project File**: [kicad_project/music_pad.kicad_pro](kicad_project/music_pad.kicad_pro)
 - **KiCad Schematic**: [kicad_project/music_pad.kicad_sch](kicad_project/music_pad.kicad_sch)
 - **KiCad PCB Layout**: [kicad_project/music_pad.kicad_pcb](kicad_project/music_pad.kicad_pcb)
-- **Fabrication Gerber Archive**: [gerbers.zip](gerbers.zip) *(Ready for JLCPCB, PCBWay)*
+- **Fabrication Gerber Archive**: [gerbers.zip](gerbers.zip)
 - **Bill of Materials Spreadsheet**: [BOM.csv](BOM.csv)
 - **Engineering Journal**: [JOURNAL.md](JOURNAL.md)
