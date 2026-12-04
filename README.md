@@ -15,17 +15,7 @@ When the **MODE** button is pressed, a menu appears on the screen. This menu all
 ![Bottom View](./docs/renders/pcb_render_bottom.png)
 
 ### Schematic
-![Schematic Diagram](./docs/images/schematic.png)  
-*(Vector PDF available at [docs/images/schematic.pdf](./docs/images/schematic.pdf) | Vector SVG at [docs/images/schematic_diagram.svg](./docs/images/schematic_diagram.svg))*
-
-### PCB Board Layout
-#### Top Layer Layout (Orthogonal SPI/I2S Routing & Ground Plane)
-![PCB Layout Top](./docs/images/pcb_layout_top.png)
-
-#### Bottom Layer Layout (Power Rails & Ground Plane)
-![PCB Layout Bottom](./docs/images/pcb_layout_bottom.png)
-
-
+![Schematic Diagram](./docs/images/schematic.png) 
 ---
 ---
 
