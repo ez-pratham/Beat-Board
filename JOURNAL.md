@@ -60,6 +60,7 @@ October 21: Coding and Simulation
 
 Today I started writing the code for the Beat Board. Before moving I wanted to test whether my idea would actually work so I decided to use Wokwi for simulation.
 
+
 I wrote the code that I planned to use for the project and temporarily removed the display-related part so I could test the functionalities in the simulation.
 
 ![Screenshot 2026-10-22 213432](https://halflife.hackclub-assets.com/sessions/r1nSTxCFQ2zE35VmMrOpNVe2xLvWebY1/7d64f11d14dd87ba7a537d242ef3f25427656e0e91b01361c68e12d2b7bbf29f.jpg)
