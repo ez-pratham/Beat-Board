@@ -15,7 +15,7 @@ When the **MODE** button is pressed, a menu appears on the screen. This menu all
 ![Bottom View](./docs/renders/pcb_render_bottom.png)
 
 ### Schematic
-![Schematic Diagram](.docs/images/schematic_diagram.svg) 
+![Schematic Diagram](./docs/images/schematic_diagram.svg)
 ---
 ---
 
